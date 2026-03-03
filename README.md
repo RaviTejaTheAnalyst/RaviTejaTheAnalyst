@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I'm Ravi Teja
 
-<!--
-**RaviTejaTheAnalyst/RaviTejaTheAnalyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 Data Analyst | Fraud & Risk Analysis
 
-Here are some ideas to get you started:
+I specialize in analyzing business data, identifying risk patterns, and building dashboards that convert raw data into actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 Professional Experience
+
+- Business Operations Associate – Google Ads Verification
+- Content Reviewer – YouTube Content Compliance
+
+---
+
+## 🛠 Technical Skills
+
+✔ SQL  
+✔ Python (Pandas)  
+✔ Excel (Advanced)  
+✔ Power BI  
+✔ Data Cleaning  
+✔ Fraud Detection Analysis  
+
+---
+
+## 📂 Featured Projects
+
+🔹 Google Ads Fraud Detection Analysis  
+🔹 YouTube Content Trend Analysis  
+🔹 Sales Performance Dashboard  
+
+---
+
+## 📫 Connect With Me
+
+📍 Hyderabad, India  
+🔗 LinkedIn: https://www.linkedin.com/feed/
