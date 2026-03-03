@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Ravi Teja
+# Hi, I'm Ravi Teja
 
 ## 📊 Data Analyst | Fraud & Risk Analysis
 
